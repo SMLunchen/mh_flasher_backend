@@ -1,8 +1,8 @@
 FROM nginx:alpine
 
 # Metadata
-LABEL version="firmware-0.4.91-mh-600a0df-20251104-155459-mh-deeabe4-20261221-103051"
-LABEL build_date="2026-12-21T10:30:51Z"
+LABEL version="firmware-0.4.91-mh-600a0df-20251104-155459-mh-deeabe4-20261222-100808"
+LABEL build_date="2026-12-22T10:08:08Z"
 LABEL description="Custom Meshtastic Firmware Backend"
 
 # Install additional tools for health checks
